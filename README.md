@@ -357,6 +357,7 @@ The list is sorted by alphabetical order.
 - [Awesome LIDAR](https://github.com/szenergy/awesome-lidar)
 - [Awesome Robotics Libraries](http://jslee02.github.io/awesome-robotics-libraries)
 - [Awesome Robotics](https://github.com/ahundt/awesome-robotics#point-clouds)
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 
 ### Canadian Robotics Research Lists
 
