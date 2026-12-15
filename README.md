@@ -17,7 +17,9 @@ We added abitrary criterias to be listed here with the intention to be transpare
   - [Aerospace](#aerospace)
   - [Construction](#construction)
   - [Natural Resources](#natural-resources)
+  - [Industrial Robotics](#industrial-robotics)
   - [Warehouse Robotics](#warehouse-robotics)
+  - [Autonomous Driving](#autonomous-driving)
 - [Organisations and Divisions](#organisations-and-divisions)
 - [Laboratories](#laboratories)
   - [Alberta](#alberta)
@@ -131,7 +133,7 @@ The list is sorted by alphabetical order.
 - [Sir Steward](https://sirsteward.com) - Designs and manufactures delivery robots, smart lockers and self-serve kiosks.
 - [Think Logistics](https://www.thinklogistics.com)
 
-### Autonomous driving
+### Autonomous Driving
 
 - [Waabi](https://waabi.ai) - Develops autonomous driving systems for trucks and robotaxis.
 
