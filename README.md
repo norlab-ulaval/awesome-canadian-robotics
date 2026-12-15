@@ -65,7 +65,7 @@ The list is sorted by number of stars.
 - [The Boreas Dataset](https://www.boreas.utias.utoronto.ca) - Dataset collected by driving a repeated route over the course of 1 year, resulting in stark seasonal variations. In total, Boreas contains over 350km of driving data, including several sequences with adverse weather conditions such as rain and heavy snow.
   - [pyboreas](https://github.com/utiasASRL/pyboreas) - Devkit for the Boreas autonomous driving dataset. [![GitHub Repo stars](https://img.shields.io/github/stars/utiasASRL/pyboreas?style=social)](https://github.com/utiasASRL/pyboreas/stargazers)
 - [The Canadian Adverse Driving Conditions Dataset](http://cadcd.uwaterloo.ca) -  The CADC dataset, collected during winter within the Region of Waterloo, Canada, aims to promote research to improve self-driving in adverse weather conditions.
-- [Leddar PixSet Dataset](https://leddartech.com/solutions/leddar-pixset-dataset/) - The First Full-Waveform Flash LIDAR Dataset for Autonomous Vehicle R&D. The PixSet dataset contains 97 sequences for a total of roughly 29k frames using the AV sensor suite. Each frame has been manually annotated with 3D bounding boxes. The sequences have been gathered in various Canadian environments (e.g., urban, suburban like highway), climatic (e.g., sunny, cloudy, rainy) conditions and illumination (e.g., day, night, twilight) conditions with an instrumented vehicle.
+- [Leddar PixSet Dataset](https://leddartech.com/solutions/leddar-pixset-dataset) - The First Full-Waveform Flash LIDAR Dataset for Autonomous Vehicle R&D. The PixSet dataset contains 97 sequences for a total of roughly 29k frames using the AV sensor suite. Each frame has been manually annotated with 3D bounding boxes. The sequences have been gathered in various Canadian environments (e.g., urban, suburban like highway), climatic (e.g., sunny, cloudy, rainy) conditions and illumination (e.g., day, night, twilight) conditions with an instrumented vehicle.
 - [The Canadian Planetary Emulation Terrain Energy-Aware Rover Navigation (`enav-planetary`) Dataset](https://starslab.ca/enav-planetary-dataset) - Developed by UToronto's STARS Lab, the Energy-Aware Planetary Navigation Dataset has 1.2 km of data from a typical rover's sensor payload. The goal of this dataset is to promote rover energy management strategies for future exploratory missions to the Moon and Mars. Introduced in [The Canadian Planetary Emulation Terrain Energy-Aware Rover Navigation Dataset](https://doi.org/10.1177/0278364920908922).
   - [enav-planetary-dataset](https://github.com/utiasSTARS/enav-planetary-dataset) - ROS packages to visualize and interact with the data in RViz, helper scripts in Python to fetch and plot data from the rosbags. [![GitHub Repo stars](https://img.shields.io/github/stars/utiasSTARS/enav-planetary-dataset?style=social)](https://github.com/utiasSTARS/enav-planetary-dataset/stargazers)
 - [The Montmorency dataset](https://norlab.ulaval.ca/research/montmorencydataset) - The dataset contains the ground truth species, diameter at breast height (DBH) and position of more than 1000 trees across four forests, as well as 11 trajectories of a lidar-equipped robot going through these forests.
@@ -85,7 +85,7 @@ The list is sorted by alphabetical order.
 ### Robot manufacturers
 
 - [A&K Robotics](https://www.aandkrobotics.com) - Designs electric micromobility platforms and self-driving robotic pods. 
-- [Able Innovations](https://www.ableinnovations.com/) - Designs and produces automated patient transfer solutions.
+- [Able Innovations](https://www.ableinnovations.com) - Designs and produces automated patient transfer solutions.
 - [Avidbots](https://avidbots.com) - Designs, manufactures, sells, services, and supports autonomous cleaning robots.
 - [Bluewrist](https://bluewrist.com) - Develops industrial automation solutions and products in the areas of robotics and machine vision, including robot guidance, bin-picking, flexible inspection, 3D scanning and robot calibration.
 - [Cellula Robotics](https://www.cellula.com) - Designs and produces subsea robotic systems.
@@ -93,14 +93,16 @@ The list is sorted by alphabetical order.
 - [Clearpath](https://clearpathrobotics.com) - Designs, produces, and distributes robotic systems. They have an active [GitHub repo](https://github.com/clearpathrobotics).
 - [FingerTech Robotics](https://www.fingertechrobotics.com) - Designs and manufactures robot parts.
 - [Kinova](https://www.kinovarobotics.com) - Designs, manufactures, sells, services, and supports robotic arms. They have an active [GitHub repo](https://github.com/Kinovarobotics).
-- [Haply Robotics](https://www.haply.co/) - Designs and produces touch enables interfaces.
+- [Haply Robotics](https://www.haply.co) - Designs and produces haptic interfaces.
 - [IndroRobotics](https://indrorobotics.ca) - Is a UAV, ground and sea robotics research and development company.
 - [Marginally Clever Robots, Ltd.](https://www.marginallyclever.com) - Through education and thought leadership, we empower people to choose STEM/STEAM careers, build robots, and solve their problems sustainably.
 - [Robotiq](https://robotiq.com) - Designs, manufactures, sells, services, and supports robotic grippers.
+- [Mecademic](https://www.mecademic.com) - Designs and manufactures compact, high-precision robotic arms.
 
 ### Agriculture 
 
-- [Vineland Research & Innovation Centre](https://www.vinelandresearch.com) - Develops horticultural technology solutions. 
+- [Vineland Research & Innovation Centre](https://www.vinelandresearch.com) - Develops horticultural technology solutions.
+- [4AG Robotics](https://4ag.ai) - Develops autonomous mushroom harvesting robots.
 
 ### Aerospace
 
@@ -111,12 +113,16 @@ The list is sorted by alphabetical order.
 
 ### Construction
 
-- [Promise Robotics](https://promiserobotics.com/) - Develops automation towards a more affordable and sustainable built environment.
+- [Promise Robotics](https://promiserobotics.com) - Develops automation towards a more affordable and sustainable built environment.
 
 ### Natural Resources
 
 - [MacLean Engineering](https://macleanengineering.com)
 - [Rigid Robotics](https://rigidrobotics.com)
+
+### Industrial Robotics
+
+- [Vention](https://vention.com) - Develops hardware and software for industrial automation.
 
 ### Warehouse Robotics
 
@@ -125,6 +131,10 @@ The list is sorted by alphabetical order.
 - [Sir Steward](https://sirsteward.com) - Designs and manufactures delivery robots, smart lockers and self-serve kiosks.
 - [Think Logistics](https://www.thinklogistics.com)
 
+### Autonomous driving
+
+- [Waabi](https://waabi.ai) - Develops autonomous driving systems for trucks and robotaxis.
+
 ## Organisations and Divisions
 
 Teams, divisions, or subsidaiary working on robotics within a larger organization.
@@ -132,7 +142,7 @@ Teams, divisions, or subsidaiary working on robotics within a larger organizatio
 - [Hydro-Québec Research Institute (IREQ)](http://www.hydroquebec.com/robotics) - Has a team specialized in autonomous systems for power industries.
 - [General Dynamics Land System Canada](https://firstsourcerequest.gdls.com) - Has a team specialized in autonomy.
 - [LeddarTech](https://leddartech.com) - Has a team focusing on autonomous driving solutions.
-- [FPInnovations](https://web.fpinnovations.ca/forest-operations-solutions-to-help-the-canadian-forest-industry/forestry-4-0/) - Has a team specialized in the automation of forestry activities.
+- [FPInnovations](https://web.fpinnovations.ca/forest-operations-solutions-to-help-the-canadian-forest-industry/forestry-4-0) - Has a team specialized in the automation of forestry activities.
 - [Institut du véhicule innovant (IVI)](https://www.ivisolutions.ca)
 - [Area X.O](https://areaxo.com)
 - [Provectus Robotics Solutions Inc.](https://www.rheinmetall.ca/en/rheinmetall_canada/systemsandproducts/electronicsystems/unmanned_vehicles/index.php) - A subsidaiary of Rheinmetall. Provides autonomous navigation technology that helps solve their safety, labour, and budgetary challenges.
@@ -219,9 +229,9 @@ The list is sorted by alphabetical order.
   - Director: [Josh Marshall](https://scholar.google.ca/citations?user=2zOIvcUAAAAJ)
 - [People, AI, & Robots lab (PAIR)](https://www.pair.toronto.edu) - From the University of Toronto and specialized in robotic manipulation, robot learning, reinforcement learning, machine learning, and computer vision.
   - Director: [Animesh Garg](https://scholar.google.ca/citations?user=zp8V7ZMAAAAJ)
-- [Robot Vision and Learnig](https://rvl.cs.toronto.edu/) - From the University of Toronto and specialized in safe robot learning, 3D vision and generative models for simulation.
+- [Robot Vision and Learnig](https://rvl.cs.toronto.edu) - From the University of Toronto and specialized in safe robot learning, 3D vision and generative models for simulation.
   - Director: [Florian Shkurti](https://scholar.google.com/citations?user=BDmtLHsAAAAJ)
-- [Robora Lab](https://roboralab.com/) - From Queen's University and specialized in navigation and learning for drones. 
+- [Robora Lab](https://roboralab.com) - From Queen's University and specialized in navigation and learning for drones. 
   - Director: [Melissa Greeff](https://scholar.google.com/citations?user=VC1-H1AAAAAJ)
 - [Robotics & Automatic Control Laboratory](http://atayebi.lakeheadu.ca/research_group.html) - From the Lakehead University and specilalized in design of estimation and control algorithms for UAVs, vision-aided inertial navigation systems, multi-UAV collaborative applications, and GPS-denied environments.
   - Director: [Abdelhamid Tayebi](https://scholar.google.ca/citations?user=bZXTyF4AAAAJ)
@@ -272,7 +282,7 @@ The list is sorted by alphabetical order.
   - Director: [Inna Sharf](https://scholar.google.ca/citations?user=Ys2mNPkAAAAJ)
 - [Control and Robotics Laboratory (CoRo)](https://en.etsmtl.ca/unites-de-recherche/coro/accueil) - From École de technologie supérieure (ÉTS) and specialized in precision robotics, parallel robotics, mechatronics, haptics, and control.
   - Director: [Ilian Bonev](https://scholar.google.ca/citations?user=YdVfbUgAAAAJ)
-- [Dynamics, Estimation, and Control in Aerospace and Robotics (DECAR)](https://sites.google.com/view/decarresearch/) - From McGill Univeristy and specialized in state estimation (navigation),  guidance, and control for aerial, ground, underwater and space robotic systems.
+- [Dynamics, Estimation, and Control in Aerospace and Robotics (DECAR)](https://sites.google.com/view/decarresearch) - From McGill Univeristy and specialized in state estimation (navigation),  guidance, and control for aerial, ground, underwater and space robotic systems.
   - Director: [James Forbes](https://scholar.google.com/citations?user=PVJW68EAAAAJ&hl=en)
 - [Intelligent / Interactive / Integrated / Interdisciplinary Robot Lab (IntRoLab)](https://introlab.3it.usherbrooke.ca) - From Université de Sherbrooke and specialized in service robots, all-terrain robots, interactive robots, assistive robotics, tele-health robotics, automobile, and surgical robots.
   - Director: [Francois Michaud](https://scholar.google.ca/citations?user=CHlw77gAAAAJ)
@@ -360,5 +370,5 @@ The list is sorted by alphabetical order.
 
 ### Canadian Robotics Research Lists
 
-- [Women in Academic Research in Robotics in Canada](https://canada-robotics-research-lists.github.io/canada-women-in-robotics-research/)
-- [BIPOC in Academic Research in Robotics in Canada](https://canada-robotics-research-lists.github.io/canada-BIPOC-in-robotics-research/)
+- [Women in Academic Research in Robotics in Canada](https://canada-robotics-research-lists.github.io/canada-women-in-robotics-research)
+- [BIPOC in Academic Research in Robotics in Canada](https://canada-robotics-research-lists.github.io/canada-BIPOC-in-robotics-research)
